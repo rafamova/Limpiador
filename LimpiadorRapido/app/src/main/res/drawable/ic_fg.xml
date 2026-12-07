@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- mango de la escoba -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M63,24 L69,26.5 L56,58 L50,55.5 Z" />
+    <!-- cepillo -->
+    <path android:fillColor="#FFD54F"
+        android:pathData="M42,52 L64,61 L58,84 L30,72.5 Z" />
+    <path android:strokeColor="#F9A825" android:strokeWidth="2"
+        android:pathData="M37,63 L50,82 M44,66 L56,83" />
+    <!-- destellos -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M34,30 L36,36 L42,38 L36,40 L34,46 L32,40 L26,38 L32,36 Z" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M76,48 L77.3,52 L81,53.2 L77.3,54.5 L76,58.5 L74.7,54.5 L71,53.2 L74.7,52 Z" />
+</vector>

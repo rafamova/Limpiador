@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true"
+    android:background="@color/fondo"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🧹 Limpiador Rápido"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#0D47A1" />
+
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:padding="12dp"
+        android:background="#FFFFFF"
+        android:text="Listo."
+        android:textSize="15sp"
+        android:textColor="#263238" />
+
+    <TextView
+        android:id="@+id/cabecera"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="4dp"
+        android:text="Apps que se detendrán (toca una para quitarla o ponerla):"
+        android:textSize="14sp"
+        android:textColor="@color/gris" />
+
+    <ListView
+        android:id="@+id/lista"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnDetener"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="12dp"
+        android:text="Forzar detención"
+        android:textSize="17sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/rojo" />
+
+    <Button
+        android:id="@+id/btnMemoria"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="6dp"
+        android:text="Liberar memoria"
+        android:textSize="17sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/azul" />
+
+    <Button
+        android:id="@+id/btnCerrar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="6dp"
+        android:text="Cerrar app"
+        android:textSize="17sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/gris" />
+</LinearLayout>

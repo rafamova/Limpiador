@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Limpiador Rápido</string>
+    <string name="accessibility_desc">Permite que Limpiador Rápido pulse por ti «Forzar detención» en Ajustes y «Cerrar todo» en las apps recientes. Solo actúa cuando tocas sus botones y no lee ni guarda nada más.</string>
+</resources>

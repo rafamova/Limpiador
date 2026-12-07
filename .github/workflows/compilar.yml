@@ -1,11 +1,14 @@
 name: Compilar APK
 on: [push, workflow_dispatch]
+
+permissions:
+  contents: write
+
 jobs:
   apk:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o LimpiadorRapido.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -13,8 +16,21 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - run: cd LimpiadorRapido && gradle assembleDebug --no-daemon
+      - name: Compilar
+        working-directory: LimpiadorRapido
+        run: gradle assembleDebug --no-daemon --stacktrace
+      - name: Preparar APK
+        run: cp LimpiadorRapido/app/build/outputs/apk/debug/app-debug.apk LimpiadorRapido.apk
       - uses: actions/upload-artifact@v4
         with:
           name: LimpiadorRapido-APK
-          path: LimpiadorRapido/app/build/outputs/apk/debug/app-debug.apk
+          path: LimpiadorRapido.apk
+      - name: Publicar para descargar desde el móvil
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete ultima --yes --cleanup-tag || true
+          gh release create ultima LimpiadorRapido.apk \
+            --target "${{ github.sha }}" \
+            --title "Limpiador Rápido (última versión)" \
+            --notes "APK compilado automáticamente. Descárgalo desde el móvil e instálalo."
